@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Summarizer",
+  "description": "一个智能的 AI 驱动的文章摘要生成器，可以将长篇文章浓缩成简洁的见解、关键要点和结构化概述。",
+  "requestFramePermissions": []
+}
